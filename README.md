@@ -56,7 +56,7 @@ when the user grants access.
 Google Play Billing is the only purchase mechanism. Purchase handling is device-side, and app
 backup is disabled.
 
-See [Security and privacy](docs/security-privacy.md) for the complete security checklist,
+See [Security and privacy](security-privacy.md) for the complete security checklist,
 permission decisions, and Play Data safety answers.
 
 ## Technology
