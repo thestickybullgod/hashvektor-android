@@ -24,6 +24,7 @@ Include:
   `adb shell pidof com.planetarchives.hashvektor`, then use the number it prints:
   `adb logcat -d --pid=NUMBER > log.txt`. Read the file and remove anything personal
   (paths, usernames, device names) before attaching it
+  
 Please check existing issues first. Never attach private files, personal data, passwords,
 signing keys, or purchase receipts.
 
@@ -46,7 +47,7 @@ numbers, receipts, or account details in a public issue or Discussion.
 
 Do not report a suspected vulnerability in a public issue or Discussion. Follow the private
 reporting instructions in [SECURITY.md](SECURITY.md). For privacy questions, see
-[Security and privacy](docs/security-privacy.md).
+[Security and privacy](security-privacy.md).
 
 ## Response expectations
 
