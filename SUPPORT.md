@@ -13,12 +13,17 @@ start a thread in [GitHub Discussions Q&A](https://github.com/thestickybullgod/h
 [Open a bug report](https://github.com/thestickybullgod/hashvektor-android/issues/new?template=bug_report.yml).
 Include:
 
-- HashVektor version
-- Android version and device model
+- HashVektor version: in HashVektor, tap the gear and scroll to the version
+- Android version and device model: Android Settings > About phone
 - Steps to reproduce the issue
 - What you expected and what happened
-- A sanitized screenshot or log, if useful
-
+- Whether it happens every time or only sometimes, and whether it still happens after
+  restarting the app
+- A screenshot, if useful. Crop out notifications and private file names
+- A log, if you can connect the device to a computer. With HashVektor open, run
+  `adb shell pidof com.planetarchives.hashvektor`, then use the number it prints:
+  `adb logcat -d --pid=NUMBER > log.txt`. Read the file and remove anything personal
+  (paths, usernames, device names) before attaching it
 Please check existing issues first. Never attach private files, personal data, passwords,
 signing keys, or purchase receipts.
 
